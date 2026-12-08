@@ -1,0 +1,372 @@
+{
+  "project": {
+    "schemaVersion": "1.0",
+    "handoffDate": "2026-12-08",
+    "name": "CF. THE LIVING ARCHIVE",
+    "edition": "Signature Edition",
+    "owner": "Camilo Fuenzalida",
+    "instagram": "@CAMILOFUENZALIDA.V",
+    "instagramUrl": "https://www.instagram.com/camilofuenzalida.v/",
+    "locationContext": "Santiago, Chile",
+    "locale": "es-CL",
+    "currency": "CLP",
+    "timezone": "America/Santiago",
+    "proposedDomain": "camilofuenzalida.cl",
+    "domainVerified": false,
+    "operatingBudgetCLP": 30000,
+    "infrastructureChoice": "B — own code and portable infrastructure",
+    "hostingProvider": "Undecided",
+    "developmentMode": "AI-assisted",
+    "visualBaseline": "V06 Signature Edition",
+    "functionalBaseline": "V07.1",
+    "productionTarget": "1.0",
+    "prototypeSource": "Functional reconstruction from conversation",
+    "originalSourceVerified": false,
+    "browserTestsIndependentlyExecuted": false,
+    "authenticPortfolioAvailable": false,
+    "securityStatus": "DEMO ONLY — NOT FOR REAL CUSTOMER DATA"
+  },
+  "decisions": [
+    {
+      "version": "V01",
+      "name": "Photography Studio",
+      "keep": [
+        "Premium positioning",
+        "Own platform",
+        "Portfolio, bookings and cloud delivery",
+        "Photographer ownership of code, data and domain"
+      ],
+      "superseded": [
+        "Conventional landing-page layout",
+        "Initial Atelier Noir placeholder brand"
+      ]
+    },
+    {
+      "version": "V02",
+      "name": "The Darkroom",
+      "keep": [
+        "Photography as the core navigation metaphor",
+        "Experimental interaction",
+        "Distinctive visual identity"
+      ],
+      "superseded": [
+        "Camera controls as the main interface",
+        "Technical reticles",
+        "Red accent",
+        "Brutalist direction"
+      ]
+    },
+    {
+      "version": "V03",
+      "name": "Quiet Luxury",
+      "keep": [
+        "Quiet luxury",
+        "Editorial restraint",
+        "Minimalism",
+        "Sophistication"
+      ],
+      "superseded": [
+        "Carousel as primary navigation"
+      ]
+    },
+    {
+      "version": "V04",
+      "name": "The Living Archive",
+      "keep": [
+        "Spatial 2D archive",
+        "Floating photographs",
+        "Accessible index",
+        "Three universes",
+        "Editorial stories",
+        "Concierge",
+        "Client gallery",
+        "Studio Manager"
+      ],
+      "superseded": [
+        "Visible technical coordinates",
+        "Uniform small print frames"
+      ]
+    },
+    {
+      "version": "V05",
+      "name": "Art Direction",
+      "keep": [
+        "Asymmetric editorial cover",
+        "Monumental photographs",
+        "Negative space",
+        "Visual hierarchy",
+        "Invisible technology",
+        "Inspiration Room concept"
+      ],
+      "superseded": [
+        "Simplified booking/gallery as a permanent replacement for full V04 functionality"
+      ]
+    },
+    {
+      "version": "V06",
+      "name": "Signature Edition",
+      "keep": [
+        "Cinematic Edition + Fashion Editorial + Private Museum",
+        "Shared-image transitions",
+        "Spatial inertia",
+        "Integrated moodboard",
+        "Seven-step concierge",
+        "Quote and acceptance simulation",
+        "Signature Delivery",
+        "Admin curation"
+      ],
+      "superseded": []
+    },
+    {
+      "version": "V07",
+      "name": "Refinement / Final Exhibition internal label",
+      "keep": [
+        "Twelve public reference photographs",
+        "Local image replacement",
+        "Cover curation",
+        "Image diagnostics",
+        "Responsive navigation"
+      ],
+      "superseded": [
+        "Final Exhibition as public brand name",
+        "Public diagnostic bar",
+        "Shared public/private photo library",
+        "Unrelated alternate photographs as silent replacements"
+      ]
+    },
+    {
+      "version": "V07.1",
+      "name": "Stable candidate",
+      "keep": [
+        "Signature Edition public name",
+        "12 public and 4 independent delivery sample assets",
+        "Separate asset libraries",
+        "Admin-only diagnostics",
+        "Social derivative up to 1080px",
+        "Navigation history and focus",
+        "No false artist portrait",
+        "Configurable demo quote deposit"
+      ],
+      "superseded": []
+    }
+  ],
+  "architecture": {
+    "frontend": "Next.js App Router, TypeScript strict, Tailwind/CSS, Motion or equivalent lightweight animation",
+    "backend": "Next.js server modules and validated API handlers",
+    "database": "Self-managed PostgreSQL",
+    "orm": "Drizzle ORM with versioned migrations",
+    "authentication": "Better Auth or explicitly approved compatible replacement; admin MFA",
+    "storage": "Cloudflare R2 private S3-compatible storage",
+    "derivatives": "Sharp server-side processing; background jobs for large operations",
+    "reverseProxy": "Caddy with HTTPS",
+    "deployment": "Docker Compose on a provider-neutral VPS",
+    "sourceControl": "Private GitHub repository owned by Camilo",
+    "email": "Resend or approved transactional equivalent",
+    "automation": "n8n in a later phase; deterministic core workflows first",
+    "calendar": "Internal canonical agenda; optional Google Calendar integration",
+    "tests": "Vitest, Playwright, accessibility checks and security regression tests",
+    "payments": "Provider not selected; no collection of card details in application",
+    "databaseEntities": [
+      "users",
+      "sessions",
+      "clients",
+      "services",
+      "availability",
+      "bookings",
+      "inquiries",
+      "projects",
+      "galleries",
+      "gallery_members",
+      "photos",
+      "portfolio_entries",
+      "moodboards",
+      "moodboard_items",
+      "favorites",
+      "download_events",
+      "quotes",
+      "quote_versions",
+      "payments",
+      "site_settings",
+      "audit_logs",
+      "background_jobs",
+      "notification_outbox",
+      "consents",
+      "deletion_requests"
+    ],
+    "budgetPlanningCLP": {
+      "vps": 12000,
+      "storageExample200GB": 2708,
+      "domainMonthlyEquivalent": 833,
+      "independentBackup": 4000,
+      "contingency": 5000,
+      "indicativeTotal": 24541,
+      "note": "Historical planning estimate only; verify actual prices, FX, taxes, operation charges and capacity before purchase."
+    },
+    "ownership": "Domain, DNS, repository, hosting, storage and credentials under owner-controlled accounts.",
+    "portability": "Standard PostgreSQL, Docker, S3 API and documented export/restore. Avoid proprietary dependencies where unnecessary."
+  },
+  "qa": [
+    {
+      "id": "REG-01",
+      "requirement": "Cover preserves quiet luxury and Signature Edition composition.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-02",
+      "requirement": "Diagnostics are not visible on public pages.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-03",
+      "requirement": "Spatial archive supports dragging, zooming and collection changes.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-04",
+      "requirement": "Index opens works without using the spatial map.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-05",
+      "requirement": "Returning from a story restores archive position.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-06",
+      "requirement": "Transitions and backward navigation work.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-07",
+      "requirement": "Selected photographs appear in the moodboard.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-08",
+      "requirement": "Moodboard references reach the concierge inquiry.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-09",
+      "requirement": "Inquiry appears in The Studio.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-10",
+      "requirement": "Quotation can be generated and accepted without confirming a real booking.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-11",
+      "requirement": "Replacing a public image does not affect the client collection.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-12",
+      "requirement": "Replacing a client image does not affect cover or moodboard.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-13",
+      "requirement": "Individual and ZIP downloads contain the corresponding files.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-14",
+      "requirement": "Social derivative has maximum 1080px on its longest side.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-15",
+      "requirement": "Interface functions on mobile and desktop.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    },
+    {
+      "id": "REG-16",
+      "requirement": "Keyboard, focus and reduced-motion preference function correctly.",
+      "userReportedResult": "PASS",
+      "baseline": "V07.1",
+      "evidence": "User marked the interactive checklist Correcto in conversation.",
+      "independentTest": "NOT RUN",
+      "newImplementationResult": "PENDING"
+    }
+  ],
+  "productionTests": [
+    "Anonymous/private cross-user access is denied.",
+    "Revoked gallery membership cannot issue new signed URLs.",
+    "Private asset cannot be published through a public asset selector.",
+    "Malicious MIME, oversized image and invalid upload are rejected.",
+    "Concurrent booking attempts do not create overlapping confirmations.",
+    "Repeated inquiry/payment/webhook requests are idempotent.",
+    "Payment redirect alone cannot confirm payment or booking.",
+    "Quote version and acceptance audit trail are immutable.",
+    "No private metadata or tokens appear in logs or public HTML.",
+    "Social derivatives retain orientation and strip sensitive metadata.",
+    "Deletion/export and retention workflows are tested.",
+    "Database and object backup restore is verified.",
+    "Chrome, Firefox, Safari and representative mobile devices tested.",
+    "Accessibility audit and manual keyboard/screen-reader checks completed.",
+    "Performance measured with realistic photographic content.",
+    "Failed integrations produce honest UI states, retries and escalation."
+  ]
+}

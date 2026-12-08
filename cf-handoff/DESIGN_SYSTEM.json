@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "wordmark": "Camilo Fuenzalida",
+    "monogram": "cf.",
+    "concept": "The Living Archive",
+    "edition": "Signature Edition",
+    "taglineEN": "Beyond the ordinary.",
+    "taglineES": "Una manera distinta de mirar.",
+    "registeredTrademarkClaim": false
+  },
+  "palette": {
+    "ivory": "#EEEAE1",
+    "porcelain": "#FAF8F2",
+    "ink": "#24251F",
+    "stone": "#716E64",
+    "matteBronze": "#A58F70"
+  },
+  "typography": {
+    "prototypeSerif": "Georgia, Times New Roman, serif",
+    "prototypeSans": "Arial, Helvetica, sans-serif",
+    "production": "Editorial serif and discreet sans-serif. Confirm licensed fonts with owner; self-host where appropriate.",
+    "note": "Do not silently replace the approved typography system."
+  },
+  "collections": {
+    "identity": {
+      "title": "Identity.",
+      "label": "Estudio y editorial",
+      "phrase": "La expresión de quién eres.",
+      "background": "#E5E5DF",
+      "ink": "#191B17",
+      "mood": "Monochrome",
+      "audience": [
+        "Portraits",
+        "Influencers",
+        "Fashion",
+        "Personal brands",
+        "Commercial editorial"
+      ]
+    },
+    "eternity": {
+      "title": "Eternity.",
+      "label": "Matrimonios",
+      "phrase": "La belleza de lo que permanece.",
+      "background": "#EEE4D5",
+      "ink": "#42392F",
+      "mood": "Warm light"
+    },
+    "after": {
+      "title": "After hours.",
+      "label": "Eventos privados",
+      "phrase": "La memoria de una noche.",
+      "background": "#171A17",
+      "ink": "#EEEAE1",
+      "mood": "Night / cinematic"
+    }
+  },
+  "motion": {
+    "sharedImageTransitionMs": 690,
+    "spatialNavigation": true,
+    "inertia": true,
+    "pinchZoom": true,
+    "keyboardNavigation": true,
+    "reducedMotion": "Mandatory",
+    "autoplaySound": false
+  }
+}
