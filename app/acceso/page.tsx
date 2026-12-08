@@ -1,0 +1,6 @@
+'use client';
+import {useState} from 'react';
+export default function Access(){
+ const [step,setStep]=useState('login'),[error,setError]=useState(''),[busy,pending]=useState(false);
+ return <div className="narrow"><small>Signature Delivery / The Vault</small><h1>Tu archivo privado.</h1><form onSubmit={async e=>{e.preventDefault();const values=Object.fromEntries(new FormData(e.currentTarget));pending(true);setError('');try{const r=await fetch('/api/auth/'+(step==='login'?'sign-in/email':'two-factor/verify-totp'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(values)});if(!r.ok)throw Error();const data=await r.json();if(data.twoFactorRedirect)setStep('mfa');else location.assign('/cuenta')}catch{setError('No pudimos validar el acceso. Comprueba tus credenciales.')}finally{pending(false)}}}>{step==='login'?<><label>Correo<input required name="email" type="email" autoComplete="username"/></label><label>Contraseña<input required name="password" type="password" autoComplete="current-password"/></label></>:<label>Código de tu autenticador<input autoFocus required name="code" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6}"/></label>}<button disabled={busy}>Ingresar ↗</button><p role="alert">{error}</p></form></div>
+}

@@ -1,0 +1,7 @@
+'use client';
+import {useState} from 'react';
+async function post(path:string,data:object){const r=await fetch('/api/auth/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});if(!r.ok)throw Error();return r.json()}
+export default function Security({enabled}:{enabled:boolean}){
+ const [secret,setSecret]=useState(''),[backup,setBackup]=useState(''),[error,setError]=useState('');
+ return <details><summary>Seguridad de la cuenta</summary>{!enabled&&<form onSubmit={async e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.currentTarget));try{if(!secret){const result=await post('two-factor/enable',data);setSecret(new URL(result.totpURI).searchParams.get('secret')!);setBackup(result.backupCodes.join(' · '))}else{await post('two-factor/verify-totp',data);location.reload()}}catch{setError('No se pudo verificar el segundo factor.')}}}>{secret?<><p>Agrega esta clave en tu autenticador. Guarda los códigos de recuperación en un lugar privado.</p><code>{secret}</code><p>{backup}</p><label>Código de verificación<input name="code" required pattern="[0-9]{6}"/></label></>:<label>Confirma tu contraseña para activar el autenticador<input name="password" required type="password"/></label>}<button>{secret?'Verificar código':'Configurar segundo factor'}</button></form>}{enabled&&<p>Segundo factor activo.</p>}<button onClick={async()=>{try{await post('sign-out',{});location.assign('/')}catch{setError('No se pudo cerrar la sesión.')}}}>Cerrar sesión</button><p role="alert">{error}</p></details>
+}
